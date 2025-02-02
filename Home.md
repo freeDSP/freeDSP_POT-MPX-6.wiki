@@ -10,8 +10,8 @@ A photo of using with FreeDSP Classic SMD A/B (https://github.com/CyberPit/FreeD
 ## PCB Design  
 A KiCAD design files is attached [here](https://github.com/freeDSP/freeDSP_POT-MPX-6/tree/main/SOURCES/KiCAD)  
   
-## Sample SigimaStudio Projects  
-* Acquisition Timing Evaluation Project  
-* 6 Bands EQ Project
+## [Sample SigimaStudio Projects](https://github.com/freeDSP/freeDSP_POT-MPX-6/tree/main/SOURCES/SigmaStudio)  
+* [Acquisition Timing Evaluation Project](https://github.com/freeDSP/freeDSP_POT-MPX-6/blob/main/SOURCES/SigmaStudio/AUXADC-MUX_Evaluation.dspproj)  
+* [6 Bands EQ Project](https://github.com/freeDSP/freeDSP_POT-MPX-6/blob/main/SOURCES/SigmaStudio/AUXADC-MUX_Sample1-GEQ.dspproj)
 * Variable Crossover Frequency Channel Divider
 
