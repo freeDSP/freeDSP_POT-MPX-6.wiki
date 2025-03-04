@@ -12,7 +12,7 @@ A cyclic reading operation and using the Sample & Hold technique to update AUX-A
 
 ![AUXADC_SampleTiming](https://github.com/user-attachments/assets/223a0205-5ddd-4922-a92c-0beacc761270)
 
-AUX-ADC data will be sampled when the magenta or green traces stay HIGH. The sampled data will hold its value at the trace falling down LOW. Repeating this operation alternatively will enable reading two pots with one AUX-ADC.
+AUX-ADC data will be sampled when the magenta or green traces stay HIGH. The sampled data will hold its value at the trace falling down to LOW. Repeating this operation alternatively will enable reading two pots with one AUX-ADC.
 
 
 ## PCB Design  
