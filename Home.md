@@ -18,6 +18,10 @@ AUX-ADC data will be sampled when the magenta or green traces stay HIGH. The sam
 ## PCB Design  
 A KiCAD design file archive is attached [here](https://github.com/freeDSP/freeDSP_POT-MPX-6/tree/main/SOURCES/KiCAD)  
   
+Various pot layouts are possible...
+![AUXADC_MPX_Available-POTs](https://github.com/user-attachments/assets/873d0e36-c2c2-4e1f-b75c-3d968a818be4)  
+
+ 
 ## [Sample SigimaStudio Projects](https://github.com/freeDSP/freeDSP_POT-MPX-6/tree/main/SOURCES/SigmaStudio)  
 * [Acquisition Timing Evaluation Project](https://github.com/freeDSP/freeDSP_POT-MPX-6/blob/main/SOURCES/SigmaStudio/AUXADC-MUX_Evaluation.dspproj)  
 <img width="927" alt="AUXADC_POT-MUX_SubProject" src="https://github.com/user-attachments/assets/45ec4dd0-d38e-4bbd-9b84-3f87a1f6fc3e" />  
